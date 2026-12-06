@@ -3,13 +3,16 @@
   {
    "key": "mobile",
    "name": "中国移动",
-   "fetch": "2026-12-06 08:52:08",
+   "fetch": "2026-12-06 11:13:07",
    "changed": true,
-   "add": 0,
+   "add": 4,
    "del": 0,
-   "mod": 0,
-   "rst": 1,
-   "samples": []
+   "mod": 1,
+   "rst": 0,
+   "samples": [
+    "江西：1元芒果联名卡150分钟语音+30GB流量扩容包",
+    "江西：云手机福袋_10元"
+   ]
   },
   {
    "key": "unicom",
@@ -27,8 +30,8 @@
   {
    "key": "telecom",
    "name": "中国电信",
-   "fetch": "2026-12-06 08:29:23",
-   "changed": true,
+   "fetch": "2026-12-06 10:50:12",
+   "changed": false,
    "add": 0,
    "del": 5,
    "mod": 0,
@@ -40,7 +43,7 @@
   {
    "key": "gb",
    "name": "中国广电",
-   "fetch": "2026-12-06 09:11:53",
+   "fetch": "2026-12-06 11:04:26",
    "changed": false,
    "add": 0,
    "del": 4,
