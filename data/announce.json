@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-08 16:40",
+ "updated": "2026-12-08 17:56",
  "count": 176,
  "items": [
+  {
+   "id": "56377",
+   "prov": "hunan",
+   "prov_name": "湖南",
+   "title": "关于部分业务活动下线通告",
+   "date": "2026-12-08",
+   "summary": "尊敬的客户：您好！ 为持续优化宽带业务结构，推进产品迭代升级，我公司将于2026年12月9日起下线部分业务活动。由于业务调整给您带来的不便敬请谅解，感谢您对中国",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56377.html",
+   "status": "on"
+  },
   {
    "id": "56374",
    "prov": "neimenggu",
@@ -333,6 +343,16 @@
    "status": "on"
   },
   {
+   "id": "56378",
+   "prov": "hainan",
+   "prov_name": "海南",
+   "title": "咪咕视频等产品下线公告",
+   "date": "2026-12-01",
+   "summary": "尊敬的客户，您好： 因业务优化调整，自2026年12月31日24时起，我司咪咕视频等产品资费将下线并停止提供服务，具体下线资费清单请见公告附件。 已订购附件清单",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hi/index_898_898_detail_56378.html",
+   "status": "on"
+  },
+  {
    "id": "56375",
    "prov": "hainan",
    "prov_name": "海南",
@@ -553,16 +573,6 @@
    "status": "on"
   },
   {
-   "id": "56297",
-   "prov": "hunan",
-   "prov_name": "湖南",
-   "title": "关于湖南移动“三湘好物”选品招募公告",
-   "date": "2026-11-27",
-   "summary": "为落实集团公司移动爱购商城“九州好物”主题营销，丰富移动爱购商城AI豆兑换实物商品供给，满足客户对高品质生活的诉求，现面向社会公开招募湖南产地优质特色商品，相关",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56297.html",
-   "status": "on"
-  },
-  {
    "id": "56295",
    "prov": "guangxi",
    "prov_name": "广西",
@@ -660,16 +670,6 @@
    "date": "2026-11-25",
    "summary": "中国移动通信集团上海有限公司金山分公司以公开方式寻源租赁营业厅用房的需求。现结合2027年1月-6月份金山分公司营业厅租约到期情况、房东情况及拟新建营业厅区域情",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56270.html",
-   "status": "on"
-  },
-  {
-   "id": "56292",
-   "prov": "hainan",
-   "prov_name": "海南",
-   "title": "关于12580部分产品资费下线的公告",
-   "date": "2026-11-24",
-   "summary": "尊敬的客户： 您好！因业务优化调整，自2026年12月28日24时起，我司12580部分产品资费将下线并停止提供服务，具体下线资费清单请见公告附件。 已订购附件",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hi/index_898_898_detail_56292.html",
    "status": "on"
   },
   {
@@ -1903,10 +1903,10 @@
   {
    "section": "hunan",
    "name": "湖南",
-   "count": 75,
-   "active": 75,
+   "count": 76,
+   "active": 76,
    "removed": 0,
-   "updated": "2026-12-04 17:23"
+   "updated": "2026-12-08 17:56"
   },
   {
    "section": "guangdong",
@@ -1927,10 +1927,10 @@
   {
    "section": "hainan",
    "name": "海南",
-   "count": 643,
-   "active": 643,
+   "count": 644,
+   "active": 644,
    "removed": 0,
-   "updated": "2026-12-08 16:40"
+   "updated": "2026-12-08 17:56"
   },
   {
    "section": "chongqing",
