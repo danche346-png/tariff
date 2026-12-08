@@ -477,7 +477,7 @@ def main():
             history.append(entry)
         # 与电信/联通对齐：只保留最近 N 条，避免 history 无限膨胀
         # （前端需一次性下载，过大则移动端打不开）
-        history = history[-int(os.getenv("HISTORY_LIMIT") or "30"):]
+        history = history[-int(os.getenv("HISTORY_LIMIT") or "400"):]
         print("检测到变化:", {k: "add%d/rm%d/mod%d" % (v["added"], v["removed"], v["modified"]) for k, v in changes.items()})
     else:
         print("本次检测：无变化")
