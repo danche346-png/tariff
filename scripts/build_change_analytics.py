@@ -184,6 +184,7 @@ def load_site(repo_root: Path, site: dict, now_local: datetime,
         "color": site["color"], "events": [], "removalItems": [],
         "historyStart": None, "historyEnd": None, "historyRecords": 0,
         "historyError": None, "latestUpdated": None, "latestAgeHours": None,
+        "removalItemsTruncated": False, "removalItemsTotal": 0,
         "regionNames": dict(REGION_NAMES),
     }
     try:
@@ -198,7 +199,7 @@ def load_site(repo_root: Path, site: dict, now_local: datetime,
             updated_dt = parse_history_timestamp(raw_updated, 8)
             if updated_dt:
                 result["latestUpdated"] = updated_dt.strftime("%Y-%m-%d %H:%M:%S")
-                result["latestAgeHours"] = round(max(0, (now_local - updated_dt).total_seconds()) / 3600, 1)
+                result["latestAgeHours"] = round(max(0, (now_local.replace(tzinfo=None) - updated_dt).total_seconds()) / 3600, 1)
     except (OSError, ValueError):
         result["historyError"] = "未读取到最新数据摘要"
 
