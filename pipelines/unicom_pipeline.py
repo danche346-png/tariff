@@ -996,7 +996,7 @@ def main():
         entry.update(changes)
         history.append(entry)
         # 历史记录长期增长会导致 history.json 无限膨胀（names/details 已全量），保留最近 N 条即可
-        history = history[-int(os.getenv("UNICOM_HISTORY_LIMIT") or "30"):]
+        history = history[-int(os.getenv("UNICOM_HISTORY_LIMIT") or "400"):]
         print("检测到变化:", {k: "add%d/rm%d/mod%d" % (v["added"], v["removed"], v["modified"]) for k, v in changes.items()})
     else:
         print("本次检测：无变化")
