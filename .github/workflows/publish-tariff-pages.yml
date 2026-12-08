@@ -30,6 +30,8 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/site"
           rsync -a --exclude='.git' --exclude='.github' --exclude='.env*' --exclude='pipelines' --exclude='scripts' --exclude='tools' --exclude='tests' --exclude='apk' --exclude='*.apk' --exclude='*.py' --exclude='__pycache__' ./ "$RUNNER_TEMP/site/"
+          python3 scripts/build_radar_index.py "$RUNNER_TEMP/site"
+          test -s "$RUNNER_TEMP/site/radar-data/mobile.json"
           test -s "$RUNNER_TEMP/site/index.html"
           test -s "$RUNNER_TEMP/site/lt/index.html"
           test -s "$RUNNER_TEMP/site/dx/index.html"
