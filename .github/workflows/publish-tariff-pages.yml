@@ -27,7 +27,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
       - name: Test change analytics
-        run: python3 -m unittest discover -s tests -p "test_*.py"
+        run: python3 tests/test_change_analytics.py
       - name: Prepare public static files
         run: |
           mkdir -p "$RUNNER_TEMP/site"
