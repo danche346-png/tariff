@@ -350,7 +350,7 @@ def main():
         history.append(entry)
         # history 会随轮次无限增长（names/details 全量保存），
         # 前端需一次性下载，不截断最终会让移动端打不开页面。
-        history = history[-int(os.getenv("HISTORY_LIMIT") or "30"):]
+        history = history[-int(os.getenv("HISTORY_LIMIT") or "400"):]
         print("检测到变化:", {k: "add%d/rm%d/mod%d" % (v["added"], v["removed"], v["modified"]) for k, v in changes.items()})
     else:
         print("本次检测：无变化")
