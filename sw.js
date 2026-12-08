@@ -6,7 +6,7 @@
      后台静默回源比对，服务端有更新则覆盖缓存，新增内容一并入库；无缓存才回源并写入。
    - 缓存键忽略查询串；条目长期保留，仅在同前缀大版本升级时清理旧版本缓存。
    三个子站各有独立 Service Worker 与独立缓存，这里不接管子站路径。 */
-var VERSION = 'v4';
+var VERSION = 'v5';
 var PREFIX = 'tariff-cache-';
 var CACHE = PREFIX + VERSION;
 var ROOT = new URL('./', self.location).href;
@@ -154,7 +154,7 @@ self.addEventListener('fetch', function (event) {
 
   /* 带 _v= 版本号的导航页：强制网络拿最新框架（版本更新后不被旧缓存挡住） */
   var isNav = request.mode === 'navigate' || /\.html$/.test(url.pathname) || url.pathname.slice(-1) === '/';
-  if (isNav && isVersionUrl(request.url)) {
+  if (isNav && (isVersionUrl(request.url) || url.pathname === new URL('./', self.location).pathname || url.pathname === new URL('./index.html', self.location).pathname)) {
     event.respondWith(networkFirst(request, url));
     return;
   }
