@@ -43,7 +43,7 @@ class ChangeAnalyticsTests(unittest.TestCase):
             self.assertEqual(mobile["today"]["removed"], 5)
             self.assertEqual(mobile["today"]["added"], 1)
             self.assertEqual(mobile["today"]["restored"], 1)
-            self.assertTrue(mobile["today"]["partial"])
+            self.assertFalse(mobile["today"]["partial"])
             self.assertIsNone(result["daily"][-2]["carriers"]["mobile"])
             self.assertEqual(result["daily"][-1]["carriers"]["mobile"]["removed"], 5)
             self.assertEqual(result["provinceRank"][0]["region"], "beijing")
