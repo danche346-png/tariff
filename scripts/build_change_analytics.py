@@ -214,6 +214,7 @@ def load_site(repo_root: Path, site: dict, now_local: datetime,
     parsed = []
     shard_cache = {}
     remaining = detail_limit
+    detail_cutoff = (now_local.date() - timedelta(days=29)).isoformat()
     for entry in history:
         if not isinstance(entry, dict):
             continue
@@ -239,7 +240,7 @@ def load_site(repo_root: Path, site: dict, now_local: datetime,
             event["regions"][region] = counts
 
             removed = counts["removed"]
-            if removed:
+            if removed and event["date"] >= detail_cutoff:
                 shard = _load_shard(data_dir, local_dt, shard_cache)
                 detail_block = shard.get(region, {}) if isinstance(shard, dict) else {}
                 if not isinstance(detail_block, dict):
@@ -401,12 +402,9 @@ def build_analytics(repo_root: Path | str = ROOT, now: datetime | None = None) -
     province_rank.sort(key=lambda x: (-x["removed"], x["name"]))
 
     all_removal_items.sort(key=lambda x: (x["timestamp"], x["operator"], x["region"]), reverse=True)
-    details_total = sum(
-        x["count"] for x in all_removal_items
-        if start30.isoformat() <= x["date"] <= today.isoformat()
-    )
+    details_total = sum(summaries[site["id"]]["last30"]["removed"] for site in sites)
     details_limit = 4000
-    details_truncated = len(all_removal_items) > details_limit
+    details_truncated = len(all_removal_items) > details_limit or any(s["removalItemsTruncated"] for s in sites)
     all_removal_items = [
         x for x in all_removal_items
         if start30.isoformat() <= x["date"] <= today.isoformat()
